@@ -1,0 +1,1000 @@
+{
+ "version": 1,
+ "updated": "2026-12-04",
+ "regions": [
+  {
+   "key": "korea",
+   "label": "한국",
+   "country": "KR"
+  },
+  {
+   "key": "edmonton",
+   "label": "Edmonton",
+   "country": "CA"
+  },
+  {
+   "key": "calgary",
+   "label": "Calgary",
+   "country": "CA"
+  },
+  {
+   "key": "toronto",
+   "label": "Toronto",
+   "country": "CA"
+  },
+  {
+   "key": "vancouver",
+   "label": "Vancouver",
+   "country": "CA"
+  },
+  {
+   "key": "montreal",
+   "label": "Montreal",
+   "country": "CA"
+  },
+  {
+   "key": "los_angeles",
+   "label": "Los Angeles",
+   "country": "US"
+  },
+  {
+   "key": "seattle",
+   "label": "Seattle",
+   "country": "US"
+  },
+  {
+   "key": "new_york",
+   "label": "New York",
+   "country": "US"
+  },
+  {
+   "key": "chicago",
+   "label": "Chicago",
+   "country": "US"
+  },
+  {
+   "key": "san_francisco",
+   "label": "San Francisco",
+   "country": "US"
+  },
+  {
+   "key": "washington_dc",
+   "label": "Washington DC",
+   "country": "US"
+  },
+  {
+   "key": "atlanta",
+   "label": "Atlanta",
+   "country": "US"
+  },
+  {
+   "key": "dallas",
+   "label": "Dallas",
+   "country": "US"
+  }
+ ],
+ "stations": [
+  {
+   "region": "edmonton",
+   "name": "CJSR",
+   "freq": "88.5 FM",
+   "genre": "캠퍼스",
+   "url": "https://ais-sa1.streamon.fm/7093_24k.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "edmonton",
+   "name": "CBC Music",
+   "freq": "90.9 FM",
+   "genre": "팝",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "Kiss FM",
+   "freq": "91.7 FM",
+   "genre": "팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/edm917.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "The Chuck",
+   "freq": "92.5 FM",
+   "genre": "올드팝",
+   "url": "https://live.leanstream.co/CKNGFM-MP3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "edmonton",
+   "name": "CBC Radio One",
+   "freq": "93.9 FM",
+   "genre": "뉴스",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041041/ES_R1MED/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "Fairchild Radio",
+   "freq": "94.7 FM",
+   "genre": "중국어",
+   "url": "https://stream.eseenet.com/radio/fm947.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "CKUA",
+   "freq": "94.9 FM",
+   "genre": "음악",
+   "url": "https://ais-sa1.streamon.fm/7000_48k.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "edmonton",
+   "name": "Cruz FM",
+   "freq": "95.7 FM",
+   "genre": "록",
+   "url": "https://ais-sa1.streamon.fm/7263_64k.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "edmonton",
+   "name": "The Breeze",
+   "freq": "96.3 FM",
+   "genre": "올드팝",
+   "url": "https://newcap.leanstream.co/CKRAFM-MP3",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "edmonton",
+   "name": "K-97",
+   "freq": "97.3 FM",
+   "genre": "록",
+   "url": "https://newcap.leanstream.co/CIRKFM",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "edmonton",
+   "name": "Up!",
+   "freq": "99.3 FM",
+   "genre": "팝",
+   "url": "https://stream.jpbgdigital.com/CIUP.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "The Bear",
+   "freq": "100.3 FM",
+   "genre": "록",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CFBRFM.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "edmonton",
+   "name": "Now! Radio",
+   "freq": "102.3 FM",
+   "genre": "팝",
+   "url": "https://stream.jpbgdigital.com/CKNO.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "SONiC",
+   "freq": "102.9 FM",
+   "genre": "록",
+   "url": "https://rogers-hls.leanstream.co/rogers/edm1029.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "edmonton",
+   "name": "CHED",
+   "freq": "880 AM",
+   "genre": "뉴스",
+   "url": "https://corus.leanstream.co/CHEDAM-MP3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "AMP 90.3",
+   "freq": "90.3 FM",
+   "genre": "팝",
+   "url": "https://newcap.leanstream.co/CKMPFM",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "calgary",
+   "name": "CJSW",
+   "freq": "90.9 FM",
+   "genre": "캠퍼스",
+   "url": "https://cjsw.leanstream.co/CJSWFM-MP3?args=web_03",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "CJAY 92",
+   "freq": "92.1 FM",
+   "genre": "록",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CJAYFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "X92.9",
+   "freq": "92.9 FM",
+   "genre": "록",
+   "url": "http://ais-sa1.streamon.fm/7251_64k.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "CKUA",
+   "freq": "93.7 FM",
+   "genre": "음악",
+   "url": "https://ais-sa1.streamon.fm/7000_64k.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "Wild 95.3",
+   "freq": "95.3 FM",
+   "genre": "컨트리",
+   "url": "https://stream.jpbgdigital.com/CKWD.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "Star 95.9",
+   "freq": "95.9 FM",
+   "genre": "팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/cal959.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "Jack 96.9",
+   "freq": "96.9 FM",
+   "genre": "올드팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/cal969.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "Virgin Radio",
+   "freq": "98.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CIBKFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "CBC Radio One",
+   "freq": "99.1 FM",
+   "genre": "뉴스",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "Today Radio",
+   "freq": "101.5 FM",
+   "genre": "팝",
+   "url": "https://stream.jpbgdigital.com/CKCE.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "CBC Music",
+   "freq": "102.1 FM",
+   "genre": "팝",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "calgary",
+   "name": "XL 103",
+   "freq": "103.1 FM",
+   "genre": "올드팝",
+   "url": "https://newcap.leanstream.co/CFXLFM-MP3",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "calgary",
+   "name": "Country 105",
+   "freq": "105.1 FM",
+   "genre": "컨트리",
+   "url": "https://live.leanstream.co/CKRYFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "The Edge",
+   "freq": "107.3 FM",
+   "genre": "록",
+   "url": "https://live.leanstream.co/CFGQFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "calgary",
+   "name": "QR Calgary",
+   "freq": "770 AM",
+   "genre": "뉴스",
+   "url": "https://live.leanstream.co/CHQRAM-MP3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "Indie88",
+   "freq": "88.1 FM",
+   "genre": "록",
+   "url": "https://localradio.streamb.live/SB00348",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "toronto",
+   "name": "JAZZ.FM91",
+   "freq": "91.1 FM",
+   "genre": "재즈",
+   "url": "https://jazzfm91.streamb.live/SB00009",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "Kiss 92.5",
+   "freq": "92.5 FM",
+   "genre": "팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/tor925.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "toronto",
+   "name": "CBC Music",
+   "freq": "94.1 FM",
+   "genre": "팝",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "toronto",
+   "name": "Classical",
+   "freq": "96.3 FM",
+   "genre": "클래식",
+   "url": "https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "Boom 97.3",
+   "freq": "97.3 FM",
+   "genre": "올드팝",
+   "url": "https://newcap.leanstream.co/CHBMFM",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "toronto",
+   "name": "CHFI",
+   "freq": "98.1 FM",
+   "genre": "팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "toronto",
+   "name": "CBC Radio One",
+   "freq": "99.1 FM",
+   "genre": "뉴스",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "toronto",
+   "name": "Virgin Radio",
+   "freq": "99.9 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CKFMFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "The Edge",
+   "freq": "102.1 FM",
+   "genre": "록",
+   "url": "https://live.leanstream.co/CFNYFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "CHUM",
+   "freq": "104.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CHUMFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "Q107",
+   "freq": "107.1 FM",
+   "genre": "록",
+   "url": "https://live.leanstream.co/CILQFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "toronto",
+   "name": "Newstalk 1010",
+   "freq": "1010 AM",
+   "genre": "뉴스",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CFRBAMAAC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "vancouver",
+   "name": "CBC Radio One",
+   "freq": "88.1 FM",
+   "genre": "뉴스",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041050/ES_R1PVC/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "vancouver",
+   "name": "Red FM",
+   "freq": "93.1 FM",
+   "genre": "인도",
+   "url": "http://ice24.securenetsystems.net/CKYE",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "vancouver",
+   "name": "JRfm Country",
+   "freq": "93.7 FM",
+   "genre": "컨트리",
+   "url": "https://stream.jpbgdigital.com/CJJR/HEAAC/48k/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "vancouver",
+   "name": "Virgin Radio",
+   "freq": "94.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CFBTFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "vancouver",
+   "name": "Z95.3",
+   "freq": "95.3 FM",
+   "genre": "팝",
+   "url": "https://newcap.leanstream.co/CKZZFM",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "vancouver",
+   "name": "Jack 96.9",
+   "freq": "96.9 FM",
+   "genre": "올드팝",
+   "url": "https://rogers-hls.leanstream.co/rogers/van969.stream/playlist.m3u8",
+   "verified": true
+  },
+  {
+   "region": "vancouver",
+   "name": "CFOX",
+   "freq": "99.3 FM",
+   "genre": "록",
+   "url": "https://live.leanstream.co/CFOXFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "vancouver",
+   "name": "Rock 101",
+   "freq": "101.1 FM",
+   "genre": "록",
+   "url": "https://live.leanstream.co/CFMIFM-MP3",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "vancouver",
+   "name": "NOW! Radio",
+   "freq": "102.7 FM",
+   "genre": "팝",
+   "url": "https://stream.jpbgdigital.com/CKPK.m3u8",
+   "verified": true
+  },
+  {
+   "region": "vancouver",
+   "name": "Move 103.5",
+   "freq": "103.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CHQMFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "vancouver",
+   "name": "The Breeze",
+   "freq": "104.3 FM",
+   "genre": "올드팝",
+   "url": "https://newcap.leanstream.co/CHLGFM",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "vancouver",
+   "name": "CBC Music",
+   "freq": "105.7 FM",
+   "genre": "팝",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041059/ES_R2PVC/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "vancouver",
+   "name": "CKNW",
+   "freq": "730 AM",
+   "genre": "뉴스",
+   "url": "https://corus.leanstream.co/CKNWAM-MP3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "CBC Radio One",
+   "freq": "88.5 FM",
+   "genre": "뉴스",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041030/ES_R1EMT/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "montreal",
+   "name": "The Beat 92.5",
+   "freq": "92.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CKBEFMAAC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "CBC Music",
+   "freq": "93.5 FM",
+   "genre": "팝",
+   "url": "https://cbcradiolive.akamaized.net/hls/live/2041057/ES_R2ETR/master.m3u8",
+   "verified": true
+  },
+  {
+   "region": "montreal",
+   "name": "Energie",
+   "freq": "94.3 FM",
+   "genre": "록",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CKMFFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "Virgin Radio",
+   "freq": "95.9 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CJFMFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "CKOI",
+   "freq": "96.9 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CKOIFMAAC_SC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "CHOM 97.7",
+   "freq": "97.7 FM",
+   "genre": "록",
+   "url": "https://rogers-hls.leanstream.co/rogers/chomfm.stream/playlist.m3u8",
+   "verified": false
+  },
+  {
+   "region": "montreal",
+   "name": "98,5 FM",
+   "freq": "98.5 FM",
+   "genre": "뉴스",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "Rouge FM",
+   "freq": "107.3 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CITEFMAAC.aac",
+   "verified": false,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "TSN Radio 690",
+   "freq": "690 AM",
+   "genre": "스포츠",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CKGMAMAAC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "montreal",
+   "name": "CJAD 800",
+   "freq": "800 AM",
+   "genre": "뉴스",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CJADAMAAC.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "라디오코리아",
+   "freq": "1540 AM",
+   "genre": "한국어",
+   "url": "https://onair.radiokorea.com/",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "los_angeles",
+   "name": "미주복음방송",
+   "freq": "1190 AM",
+   "genre": "한국어",
+   "url": "https://streamer.radio.co/scb2948df3/listen",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "KPCC / LAist",
+   "freq": "89.3 FM",
+   "genre": "뉴스",
+   "url": "https://laist.streamguys1.com/kpcc-mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "KCRW",
+   "freq": "89.9 FM",
+   "genre": "음악",
+   "url": "https://streams.kcrw.com/kcrw_mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "KUSC",
+   "freq": "91.5 FM",
+   "genre": "클래식",
+   "url": "https://14103.live.streamtheworld.com/KUSCAAC96_SC",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "KIIS FM",
+   "freq": "102.7 FM",
+   "genre": "팝",
+   "url": "https://stream.revma.ihrhls.com/zc185/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "los_angeles",
+   "name": "KROQ",
+   "freq": "106.7 FM",
+   "genre": "록",
+   "url": "https://live.amperwave.net/direct/audacy-kroqfmaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "los_angeles",
+   "name": "KFI",
+   "freq": "640 AM",
+   "genre": "토크",
+   "url": "https://stream.revma.ihrhls.com/zc177/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "los_angeles",
+   "name": "KNX",
+   "freq": "1070 AM",
+   "genre": "뉴스",
+   "url": "https://live.amperwave.net/direct/audacy-knxamaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "라디오한국",
+   "freq": "1450 AM",
+   "genre": "한국어",
+   "url": "http://50.222.186.230:8080/stream",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "KEXP",
+   "freq": "90.3 FM",
+   "genre": "록",
+   "url": "http://live-mp3-128.kexp.org/kexp128.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "MOViN 92.5",
+   "freq": "92.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KQMVFM.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "KUOW",
+   "freq": "94.9 FM",
+   "genre": "뉴스",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KUOWFM_HIGH_MP3.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "KIRO Newsradio",
+   "freq": "97.3 FM",
+   "genre": "뉴스",
+   "url": "https://bonneville.cdnstream1.com/2643_48.aac",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "KING FM",
+   "freq": "98.1 FM",
+   "genre": "클래식",
+   "url": "https://classicalking.streamguys1.com/king-fm-mp3",
+   "verified": true,
+   "aac": true
+  },
+  {
+   "region": "seattle",
+   "name": "KISW",
+   "freq": "99.9 FM",
+   "genre": "록",
+   "url": "https://live.amperwave.net/direct/audacy-kiswfmaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "seattle",
+   "name": "KZOK",
+   "freq": "102.5 FM",
+   "genre": "록",
+   "url": "https://stream.revma.ihrhls.com/zc7787/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "new_york",
+   "name": "K-Radio",
+   "freq": "1660 AM",
+   "genre": "한국어",
+   "url": "https://streams.radio.co/s839c1142b/listen",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "new_york",
+   "name": "1010 WINS",
+   "freq": "92.3 FM",
+   "genre": "뉴스",
+   "url": "https://live.amperwave.net/direct/audacy-winsamaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "new_york",
+   "name": "WNYC",
+   "freq": "93.9 FM",
+   "genre": "뉴스",
+   "url": "https://stream.wnyc.org/wnycfm",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "new_york",
+   "name": "Z100",
+   "freq": "100.3 FM",
+   "genre": "팝",
+   "url": "https://stream.revma.ihrhls.com/zc1469/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "new_york",
+   "name": "WFAN",
+   "freq": "101.9 FM",
+   "genre": "스포츠",
+   "url": "https://live.amperwave.net/direct/audacy-wfanamaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "new_york",
+   "name": "WQXR",
+   "freq": "105.9 FM",
+   "genre": "클래식",
+   "url": "https://stream.wnyc.org/wqxr",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "new_york",
+   "name": "Lite FM",
+   "freq": "106.7 FM",
+   "genre": "팝",
+   "url": "https://stream.revma.ihrhls.com/zc1477/hls.m3u8?streamid=1477",
+   "verified": true
+  },
+  {
+   "region": "chicago",
+   "name": "WBEZ",
+   "freq": "91.5 FM",
+   "genre": "뉴스",
+   "url": "https://stream.wbez.org/wbez128.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "chicago",
+   "name": "93XRT",
+   "freq": "93.1 FM",
+   "genre": "록",
+   "url": "https://live.amperwave.net/direct/audacy-wxrtfmaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "chicago",
+   "name": "WLS-FM",
+   "freq": "94.7 FM",
+   "genre": "올드팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WLSFM.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "chicago",
+   "name": "WFMT",
+   "freq": "98.7 FM",
+   "genre": "클래식",
+   "url": "http://stream.wfmt.com/main-mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "chicago",
+   "name": "The Mix",
+   "freq": "101.9 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WTMXFM.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "san_francisco",
+   "name": "KQED",
+   "freq": "88.5 FM",
+   "genre": "뉴스",
+   "url": "https://streams.kqed.org/kqedradio",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "san_francisco",
+   "name": "KDFC",
+   "freq": "90.3 FM",
+   "genre": "클래식",
+   "url": "https://18243.live.streamtheworld.com/KDFCFMAAC96_SC",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "san_francisco",
+   "name": "Wild 94.9",
+   "freq": "94.9 FM",
+   "genre": "팝",
+   "url": "https://stream.revma.ihrhls.com/zc305/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "san_francisco",
+   "name": "KOIT",
+   "freq": "96.5 FM",
+   "genre": "팝",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KOITFM.mp3",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "san_francisco",
+   "name": "KMEL",
+   "freq": "106.1 FM",
+   "genre": "팝",
+   "url": "https://stream.revma.ihrhls.com/zc293/hls.m3u8",
+   "verified": true
+  },
+  {
+   "region": "san_francisco",
+   "name": "KCBS",
+   "freq": "106.9 FM",
+   "genre": "뉴스",
+   "url": "https://live.amperwave.net/direct/audacy-kcbsamaac-imc",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "washington_dc",
+   "name": "K-Radio 워싱턴",
+   "freq": "1310 AM",
+   "genre": "한국어",
+   "url": "https://s5.radio.co/s0a9796fe3/listen",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "atlanta",
+   "name": "애틀랜타 라디오코리아",
+   "freq": "790 AM",
+   "genre": "한국어",
+   "url": "https://s2.radio.co/s481a3f747/listen",
+   "verified": true,
+   "aac": false
+  },
+  {
+   "region": "dallas",
+   "name": "달라스 코리안 라디오",
+   "freq": "730 AM",
+   "genre": "한국어",
+   "url": "https://s2.radio.co/sa6920367a/listen",
+   "verified": true,
+   "aac": false
+  }
+ ]
+}
