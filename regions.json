@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-16",
  "regions": [
   {
    "key": "korea",
@@ -58,18 +58,8 @@
    "country": "US"
   },
   {
-   "key": "washington_dc",
-   "label": "Washington DC",
-   "country": "US"
-  },
-  {
-   "key": "atlanta",
-   "label": "Atlanta",
-   "country": "US"
-  },
-  {
-   "key": "dallas",
-   "label": "Dallas",
+   "key": "us_korean",
+   "label": "미국 한국어",
    "country": "US"
   }
  ],
@@ -81,7 +71,7 @@
    "genre": "캠퍼스",
    "url": "https://ais-sa1.streamon.fm/7093_24k.aac",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "edmonton",
@@ -104,9 +94,9 @@
    "name": "The Chuck",
    "freq": "92.5 FM",
    "genre": "올드팝",
-   "url": "https://live.leanstream.co/CKNGFM-MP3",
+   "url": "https://corus.leanstream.co/CKNGFM",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "edmonton",
@@ -131,7 +121,7 @@
    "genre": "음악",
    "url": "https://ais-sa1.streamon.fm/7000_48k.aac",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "edmonton",
@@ -318,18 +308,18 @@
    "name": "Country 105",
    "freq": "105.1 FM",
    "genre": "컨트리",
-   "url": "https://live.leanstream.co/CKRYFM-MP3",
+   "url": "https://corus.leanstream.co/CKRYFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "calgary",
    "name": "The Edge",
    "freq": "107.3 FM",
    "genre": "록",
-   "url": "https://live.leanstream.co/CFGQFM-MP3",
+   "url": "https://corus.leanstream.co/CFGQFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "calgary",
@@ -422,9 +412,9 @@
    "name": "The Edge",
    "freq": "102.1 FM",
    "genre": "록",
-   "url": "https://live.leanstream.co/CFNYFM-MP3",
+   "url": "https://corus.leanstream.co/CFNYFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "toronto",
@@ -440,9 +430,9 @@
    "name": "Q107",
    "freq": "107.1 FM",
    "genre": "록",
-   "url": "https://live.leanstream.co/CILQFM-MP3",
+   "url": "https://corus.leanstream.co/CILQFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "toronto",
@@ -509,18 +499,18 @@
    "name": "CFOX",
    "freq": "99.3 FM",
    "genre": "록",
-   "url": "https://live.leanstream.co/CFOXFM-MP3",
+   "url": "https://corus.leanstream.co/CFOXFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "vancouver",
    "name": "Rock 101",
    "freq": "101.1 FM",
    "genre": "록",
-   "url": "https://live.leanstream.co/CFMIFM-MP3",
+   "url": "https://corus.leanstream.co/CFMIFM",
    "verified": false,
-   "aac": false
+   "aac": true
   },
   {
    "region": "vancouver",
@@ -970,7 +960,7 @@
    "aac": false
   },
   {
-   "region": "washington_dc",
+   "region": "us_korean",
    "name": "K-Radio 워싱턴",
    "freq": "1310 AM",
    "genre": "한국어",
@@ -979,7 +969,7 @@
    "aac": false
   },
   {
-   "region": "atlanta",
+   "region": "us_korean",
    "name": "애틀랜타 라디오코리아",
    "freq": "790 AM",
    "genre": "한국어",
@@ -988,7 +978,7 @@
    "aac": false
   },
   {
-   "region": "dallas",
+   "region": "us_korean",
    "name": "달라스 코리안 라디오",
    "freq": "730 AM",
    "genre": "한국어",
