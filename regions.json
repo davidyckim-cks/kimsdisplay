@@ -139,7 +139,7 @@
    "genre": "올드팝",
    "url": "https://newcap.leanstream.co/CKRAFM-MP3",
    "verified": true,
-   "aac": true
+   "aac": false
   },
   {
    "region": "edmonton",
@@ -226,7 +226,7 @@
    "genre": "록",
    "url": "http://ais-sa1.streamon.fm/7251_64k.aac",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "calgary",
@@ -301,7 +301,7 @@
    "genre": "올드팝",
    "url": "https://newcap.leanstream.co/CFXLFM-MP3",
    "verified": true,
-   "aac": true
+   "aac": false
   },
   {
    "region": "calgary",
@@ -694,7 +694,7 @@
    "genre": "클래식",
    "url": "https://14103.live.streamtheworld.com/KUSCAAC96_SC",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "los_angeles",
@@ -711,7 +711,7 @@
    "genre": "록",
    "url": "https://live.amperwave.net/direct/audacy-kroqfmaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "los_angeles",
@@ -728,7 +728,7 @@
    "genre": "뉴스",
    "url": "https://live.amperwave.net/direct/audacy-knxamaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "seattle",
@@ -773,7 +773,7 @@
    "genre": "뉴스",
    "url": "https://bonneville.cdnstream1.com/2643_48.aac",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "seattle",
@@ -782,7 +782,7 @@
    "genre": "클래식",
    "url": "https://classicalking.streamguys1.com/king-fm-mp3",
    "verified": true,
-   "aac": true
+   "aac": false
   },
   {
    "region": "seattle",
@@ -791,7 +791,7 @@
    "genre": "록",
    "url": "https://live.amperwave.net/direct/audacy-kiswfmaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "seattle",
@@ -817,7 +817,7 @@
    "genre": "뉴스",
    "url": "https://live.amperwave.net/direct/audacy-winsamaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "new_york",
@@ -843,7 +843,7 @@
    "genre": "스포츠",
    "url": "https://live.amperwave.net/direct/audacy-wfanamaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "new_york",
@@ -878,7 +878,7 @@
    "genre": "록",
    "url": "https://live.amperwave.net/direct/audacy-wxrtfmaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "chicago",
@@ -923,7 +923,7 @@
    "genre": "클래식",
    "url": "https://18243.live.streamtheworld.com/KDFCFMAAC96_SC",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "san_francisco",
@@ -957,7 +957,7 @@
    "genre": "뉴스",
    "url": "https://live.amperwave.net/direct/audacy-kcbsamaac-imc",
    "verified": true,
-   "aac": false
+   "aac": true
   },
   {
    "region": "us_korean",
